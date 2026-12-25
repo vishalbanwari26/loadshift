@@ -8,7 +8,7 @@ Built in about 30 minutes with Claude Code, as a small exercise.
 
 ## How it works
 
-- Prices: DE-LU day-ahead, 15-minute slots, from Bundesnetzagentur | SMARD.de via the Energy-Charts API (CC BY 4.0). A GitHub Action fetches today and tomorrow every day after the auction and commits `docs/prices.json`.
+- Prices: DE-LU day-ahead, 15-minute slots, from Bundesnetzagentur | SMARD.de via the Energy-Charts API (CC BY 4.0), or straight from SMARD when that API is down. A GitHub Action fetches today and tomorrow every day after the auction and commits `docs/prices.json`.
 - [`docs/plan.js`](docs/plan.js): the cheapest block of consecutive slots (sliding window) for a load that must run in one go, or the cheapest slots in any order for a load that can pause, like a cold store. The baseline is starting as early as allowed.
 - The page is plain HTML and a module, no build step.
 
